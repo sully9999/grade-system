@@ -1,0 +1,13 @@
+# 编译产物与二进制文件
+*.exe
+*.pdb
+*.obj
+*.o
+
+# 隧道工具与日志
+cloudflared.exe
+tunnel.log
+node_modules/
+
+# 运行时数据（可保留则删掉此行；成绩数据请勿公开）
+data/db.txt
